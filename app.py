@@ -80,4 +80,4 @@ def perfil():
 @app.route("/logout")
 def logout():
     session.pop('suap_token', None)
-    return redirect(url_for('index'))
+    return redirect("https://suap.ifrn.edu.br/comum/logout/")
